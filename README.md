@@ -1,53 +1,31 @@
 # Tony Lo
 
-Founder building edge-first AI systems for manufacturing quality inspection.
+Co-founder & CEO of [IntelFactor](https://intelfactor.ai).
 
-I work across the full stack of applied industrial AI:
-- computer vision and inference pipelines on NVIDIA Jetson
-- FastAPI, React, TypeScript, and AWS cloud architecture
-- inspection workflows, review systems, and factory operations tooling
+I'm building software that helps manufacturers and their customers shorten the time from production to delivery, with clearer order evidence and fewer costly surprises.
 
-## What I build
+## What we're building
 
-I build systems that turn real-world factory processes into usable software:
-- camera -> inference -> evidence -> review -> action
-- edge-first deployment with optional cloud sync
-- operator-facing tools designed for production environments
+**IntelFactor — order assurance for manufactured goods.**
 
-## Current focus
+Our focus is a verifiable evidence trail for each order or lot: specifications, measurements, photos, exceptions, human release decisions, and a customer-ready report. Factory capture is offline-first; cloud services are optional and asynchronous.
 
-**IntelFactor.ai** — edge-first manufacturing intelligence for quality inspection, review workflows, and operational visibility.
+We start with practical manufacturing workflows in consumer goods, especially kitchenware, cutlery, and related metal products. The goal is measurable customer value: faster order decisions, less rework, and stronger margins.
 
-This work combines:
-- Jetson-based inference and deployment
-- API and dashboard development
-- manufacturing process understanding
-- product and operational execution
+Current product work includes:
+- Local camera capture and evidence storage on NVIDIA Jetson or a PC
+- Buyer-side order, lot, evidence, and human-review workflows
+- Controlled factory qualification and RFQ handoff experiments
 
-## Featured work
+We distinguish tested software from field-validated operation. AI-based defect decisions are **not** a requirement for our capture-only station.
 
-- **IntelFactor Inference Engine**  
-  Edge-native quality inspection runtime for NVIDIA Jetson, designed for local operation with optional cloud sync.
+## Background and interests
 
-- **Applied AI product systems**  
-  Backend APIs, dashboards, deployment workflows, and operator tools for industrial use cases.
-
-- **Manufacturing operations software**  
-  Systems connecting factory domain knowledge with modern AI infrastructure.
-
-## Core stack
-
-`Python` `FastAPI` `React` `TypeScript` `Docker` `AWS` `DynamoDB` `S3` `CloudFront` `GitHub Actions` `NVIDIA Jetson` `TensorRT` `YOLO`
-
-## Public profile
-
-I am most useful at the intersection of:
-- technical product building
-- industrial and manufacturing workflows
-- AI deployment in real operating environments
+I work at the intersection of manufacturing operations, product strategy, and applied software engineering, collaborating with engineers on Python, FastAPI, React/TypeScript, and edge/cloud systems.
 
 ## Links
 
-- Product: [intelfactor.ai](https://intelfactor.ai)
-- GitHub: [github.com/tonesgainz](https://github.com/tonesgainz)
-- LinkedIn: [linkedin.com/in/tonenv](https://linkedin.com/in/tonenv)
+- [IntelFactor](https://intelfactor.ai)
+- [LinkedIn](https://linkedin.com/in/tonenv)
+
+For company work, see the IntelFactor organization and its authorized repositories. Some customer and production repositories are private.
