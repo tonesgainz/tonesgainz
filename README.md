@@ -1,31 +1,23 @@
 # Tony Lo
 
-Co-founder & CEO of [IntelFactor](https://intelfactor.ai).
+Co-founder and CEO of [IntelFactor](https://intelfactor.ai). I build software that helps manufacturers and buyers check three things **before an order ships**. Which checks passed, what changed, and who reviewed the evidence?
 
-I'm building software that helps manufacturers and their customers shorten the time from production to delivery, with clearer order evidence and fewer costly surprises.
+## Two projects you can run locally
 
-## What we're building
+### 1. [Chowinator](https://github.com/tonesgainz/chowinator-rust-demo) · Rust
 
-**IntelFactor — order assurance for manufactured goods.**
+Four reports support or challenge a research claim. Two come from the same lab. Counting that lab twice would change the decision. Run `cargo run --quiet` to see how typed findings become a score and why the claim stays on hold.
 
-Our focus is a verifiable evidence trail for each order or lot: specifications, measurements, photos, exceptions, human release decisions, and a customer-ready report. Factory capture is offline-first; cloud services are optional and asynchronous.
+### 2. [IntelFactor Production Proof](https://github.com/tonesgainz/intelfactor-production-proof) · Python
 
-We start with practical manufacturing workflows in consumer goods, especially kitchenware, cutlery, and related metal products. The goal is measurable customer value: faster order decisions, less rework, and stronger margins.
+Follow a synthetic order from an unresolved label issue to documented rework and reinspection. Compare the two evidence reports to see what clears the blockers for human review.
 
-Current product work includes:
-- Local camera capture and evidence storage on NVIDIA Jetson or a PC
-- Buyer-side order, lot, evidence, and human-review workflows
-- Controlled factory qualification and RFQ handoff experiments
+Both demos use synthetic data and standard libraries. You can run them without accounts, API keys, or factory hardware.
 
-We distinguish tested software from field-validated operation. AI-based defect decisions are **not** a requirement for our capture-only station.
+## What I work on at IntelFactor
 
-## Background and interests
+We focus on manufactured consumer goods, including kitchenware and cutlery. A factory station captures photos and measurements locally on a Jetson or PC, even when connectivity drops. Cloud services can sync later. A reviewer can trace an exception back to the order, lot, and specification revision before deciding whether to release it.
 
-I work at the intersection of manufacturing operations, product strategy, and applied software engineering, collaborating with engineers on Python, FastAPI, React/TypeScript, and edge/cloud systems.
+I work across manufacturing operations, product strategy, and engineering with Python, FastAPI, React, TypeScript, and edge systems. We distinguish software tests from field validation. Capture works without automated defect decisions.
 
-## Links
-
-- [IntelFactor](https://intelfactor.ai)
-- [LinkedIn](https://linkedin.com/in/tonenv)
-
-For company work, see the IntelFactor organization and its authorized repositories. Some customer and production repositories are private.
+[LinkedIn](https://linkedin.com/in/tonenv) · [IntelFactor](https://intelfactor.ai)
