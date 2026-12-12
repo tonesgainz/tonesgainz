@@ -4,7 +4,7 @@
 
 I build software for factory inspections. An operator needs to keep working when the network drops. A buyer reviewing the order later needs to know which photos, measurements, and corrections belong to that lot. I work on both sides of that handoff.
 
-[LinkedIn](https://linkedin.com/in/tonenv) · [IntelFactor](https://intelfactor.ai) · [Edge Inference](https://github.com/tonesgainz/edge-inference)
+[LinkedIn](https://linkedin.com/in/tonenv) · [IntelFactor Order Assurance Pilot](https://www.intelfactor.ai/pilot/) · [Edge Inference](https://github.com/tonesgainz/edge-inference)
 
 ## Engineering at IntelFactor
 
